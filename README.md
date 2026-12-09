@@ -2,10 +2,15 @@
 
 An independently formatted, bookmark- and link-indexed PDF edition of the open-source Verse programming language documentation for convenient offline reading.
 
+## Download
+👉 **[Download the latest PDF from Releases](../../releases/latest)**
+
 ## Features
 - **Full 416-page reference** covering syntax, expressions, types, effects, concurrency, live variables, and code evolution
 - **Clickable Table of Contents & Home links** for instant chapter navigation
 - **Clean print/tablet layout** with syntax-highlighted code blocks
 
 ## Attribution & Disclaimer
-This offline edition is based on the open-source Verse programming language documentation maintained by the Verse community. The original documentation is available at [verselang/book](https://github.com) on GitHub. This edition has been independently formatted for convenient offline reading and is not an official publication of Epic Games.
+This offline edition is based on the open-source Verse programming language documentation maintained by the Verse community. The original documentation is available at [verselang.github.io/book](https://github.io) (and `verselang/book` on GitHub). This edition has been independently formatted for convenient offline reading and is not an official publication of Epic Games.
+
+
